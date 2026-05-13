@@ -1,0 +1,8 @@
+.git
+.next
+node_modules
+.runtime
+logs
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/*.sqlite-journal

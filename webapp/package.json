@@ -1,0 +1,12 @@
+{
+  "name": "jobaplus-webapp",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "node backend/src/dev-preview-server.mjs --port 4173",
+    "dev:front": "npm --prefix front run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "pages:dev": "wrangler pages dev public --d1=DB",
+    "pages:deploy": "wrangler pages deploy public"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "systemStatus": {
+    "apiKeys": { "saved": 5, "total": 7 },
+    "datasets": { "done": 12, "total": 32 },
+    "sqlite": "connected",
+    "lastCollectedAt": "미실행",
+    "localOnly": true
+  },
+  "siteKeys": [
+    { "siteName": "공공데이터포털", "agencyName": "행정안전부", "keyAlias": "dataPortal_Main", "saved": true, "approvalStatus": "승인", "lastCall": "2026-05-05 14:12" },
+    { "siteName": "Q-Net", "agencyName": "한국산업인력공단", "keyAlias": "qnet_key_01", "saved": true, "approvalStatus": "승인", "lastCall": "2026-05-05 14:08" },
+    { "siteName": "HRD-Net", "agencyName": "고용노동부", "keyAlias": "hrd_main", "saved": true, "approvalStatus": "승인", "lastCall": "2026-05-05 14:05" },
+    { "siteName": "고용24", "agencyName": "고용노동부", "keyAlias": "work24_key", "saved": true, "approvalStatus": "승인", "lastCall": "2026-05-05 14:11" },
+    { "siteName": "워크넷", "agencyName": "한국고용정보원", "keyAlias": "worknet_key", "saved": false, "approvalStatus": "-", "lastCall": "-" },
+    { "siteName": "한국고용정보원", "agencyName": "한국고용정보원", "keyAlias": "keis_key", "saved": true, "approvalStatus": "승인", "lastCall": "2026-05-05 13:58" }
+  ],
+  "datasetProgress": [
+    { "name": "자격증 기본정보", "count": 1584, "target": 1584, "status": "완료" },
+    { "name": "응시자격", "count": 920, "target": 920, "status": "완료" },
+    { "name": "시험일정", "count": 221, "target": 380, "status": "수집중" },
+    { "name": "교육과정", "count": 740, "target": 1200, "status": "수집중" },
+    { "name": "교육기관", "count": 430, "target": 430, "status": "완료" },
+    { "name": "취업률/성과정보", "count": 82, "target": 210, "status": "오류" },
+    { "name": "공통코드", "count": 34, "target": 34, "status": "완료" },
+    { "name": "매칭 사전", "count": 510, "target": 700, "status": "수집중" }
+  ],
+  "profile": {
+    "linkageState": "mock_connected",
+    "name": "김잡아",
+    "birthYear": 1989,
+    "region": "서울 마포구",
+    "education": "전문대 졸업, 경영정보 전공",
+    "certificates": ["컴퓨터활용능력 2급", "ERP 정보관리사 회계 2급"],
+    "licenses": ["2종 보통"],
+    "companies": [
+      { "name": "한빛유통", "period": "2018.03-2021.11", "role": "영업지원/매출정산" },
+      { "name": "누리서비스", "period": "2022.01-2024.08", "role": "고객상담/데이터관리" }
+    ],
+    "supportPrograms": ["국민취업지원제도 상담 가능", "내일배움카드 신청 예정"]
+  },
+  "recommendations": {
+    "certificates": [
+      { "id": "cert-001", "title": "전산회계 1급", "score": 92, "summary": "회계 보조와 사무행정 경력 확장에 적합", "reasons": ["ERP 회계 자격과 연결됨", "매출정산 경험과 직무 유사도 높음", "단기 교육과정 존재"] },
+      { "id": "cert-002", "title": "컴퓨터활용능력 1급", "score": 88, "summary": "데이터 정리/사무 자동화 직무 경쟁력 강화", "reasons": ["기존 2급 보유", "데이터관리 업무와 연결", "공공/민간 사무직 채용 활용도 높음"] },
+      { "id": "cert-003", "title": "직업상담사 2급", "score": 81, "summary": "고객상담 경력 기반 전환 직무 후보", "reasons": ["상담 경험 보유", "중장년 고용서비스 직무와 연결", "교육과정 지원 가능"] }
+    ],
+    "jobs": [
+      { "id": "job-001", "title": "사무행정 및 회계지원", "score": 90, "summary": "자격증과 경력이 가장 직접적으로 연결되는 업종", "reasons": ["매출정산 경험", "회계 자격 보유", "지역 채용 수요 존재"] },
+      { "id": "job-002", "title": "고객 데이터 관리", "score": 84, "summary": "상담 이력과 데이터관리 경험을 함께 활용", "reasons": ["CRM/상담 데이터 경험", "엑셀 활용 가능", "단기 보강 교육으로 전환 가능"] }
+    ],
+    "courses": [
+      { "id": "course-001", "title": "전산회계 1급 취득과정", "institution": "마포여성인력개발센터", "schedule": "2026.06.10-2026.08.02", "tuition": 180000, "score": 91, "requirements": "기초 회계 지식 권장" },
+      { "id": "course-002", "title": "엑셀 데이터관리 실무", "institution": "서울직업전문학교", "schedule": "2026.06.03-2026.07.12", "tuition": 120000, "score": 87, "requirements": "컴퓨터 기본 활용 가능자" },
+      { "id": "course-003", "title": "직업상담사 2급 필기 대비", "institution": "고용서비스교육원", "schedule": "2026.07.01-2026.09.15", "tuition": 240000, "score": 82, "requirements": "상담직무 관심자" }
+    ]
+  },
+  "applicationDraft": {
+    "selectedItemId": "course-001",
+    "applicationType": "education",
+    "mockStatus": "목업 신청 가능",
+    "documentStatus": "서류 갱신 필요",
+    "resume": {
+      "summary": "영업지원, 매출정산, 고객상담 경험을 바탕으로 회계/사무행정 직무 전환을 준비하고 있습니다.",
+      "careerStatements": [
+        "한빛유통에서 월별 매출정산 자료를 검토하고 거래처별 누락 데이터를 정리했습니다.",
+        "누리서비스에서 고객 문의 이력을 분류하고 반복 이슈를 데이터로 정리해 상담 품질 개선에 기여했습니다."
+      ],
+      "coverLetter": "저는 현장의 데이터를 꼼꼼하게 정리하고 문제를 끝까지 확인하는 방식으로 업무 신뢰를 쌓아왔습니다."
+    }
+  },
+  "logs": [
+    { "site": "HRD-Net", "dataset": "훈련과정 API", "keyAlias": "hrd_main", "result": "성공 (200)", "sqlite": "완료 740건", "nextAction": "증분 수집", "at": "2026-05-05 14:20" },
+    { "site": "워크넷", "dataset": "직업정보 API", "keyAlias": "-", "result": "실패 (401)", "sqlite": "미반영", "nextAction": "인증키 등록 후 재시도", "at": "2026-05-05 14:17" }
+  ],
+  "resetLogs": []
+}
+

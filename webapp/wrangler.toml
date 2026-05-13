@@ -1,0 +1,11 @@
+name = "jobaplus"
+compatibility_date = "2026-05-13"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "jobaplus-db"
+database_id = "061ea37c-7d80-41ab-a99a-4e2921163164"
+
+[vars]
+APP_NAME = "JobA!+"
+APP_STAGE = "pages-migration"

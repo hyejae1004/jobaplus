@@ -1,0 +1,1538 @@
+[
+  {
+    "fileName": "[한국산업인력공단]NCS 능력단위별 자격 종목 조회.docx",
+    "title": "[한국산업인력공단]NCS 능력단위별 자격 종목 조회",
+    "serviceNameKo": "NCS 능력단위별 자격 종목 조회 서비스",
+    "serviceNameEn": "ncsClCdJm",
+    "serviceDescription": "NCS 능력단위를 기준으로 해당 NCS 능력단위가 포함된 자격 종목 목록을 조회하는 NCS 능력단위별 자격 종목 조회 서비스.",
+    "callbackUrl": "http://apis.data.go.kr/B490007/ncsClCdJm/getNcsClCdJmList",
+    "authParamName": "serviceKey",
+    "defaultParams": {
+      "numOfRows": "10",
+      "pageNo": "1",
+      "dataFormat": "xml",
+      "ncsClCd": "1501020207_14v2"
+    },
+    "requestParams": [
+      {
+        "nameEn": "serviceKey",
+        "nameKo": "인증키",
+        "size": "100",
+        "required": "1",
+        "sample": "인증키 / (URL Encode)",
+        "description": "공공데이터포털에서 발급받은 인증키"
+      },
+      {
+        "nameEn": "numOfRows",
+        "nameKo": "한 페이지 결과 수",
+        "size": "4",
+        "required": "1",
+        "sample": "10",
+        "description": "한 페이지 결과 수"
+      },
+      {
+        "nameEn": "pageNo",
+        "nameKo": "페이지 번호",
+        "size": "4",
+        "required": "1",
+        "sample": "1",
+        "description": "페이지 번호"
+      },
+      {
+        "nameEn": "dataFormat",
+        "nameKo": "응답 데이터 포맷",
+        "size": "4",
+        "required": "1",
+        "sample": "xml",
+        "description": "응답 데이터 표준 형식 / - xml / json / (대소문자 구분 없음)"
+      },
+      {
+        "nameEn": "ncsClCd",
+        "nameKo": "NCS 능력단위코드",
+        "size": "20",
+        "required": "1",
+        "sample": "1501020207_14v2",
+        "description": "검색을 원하는 NCS 능력단위코드 값 / (c.q-net.or.kr 사이트 종목정보 참고)"
+      }
+    ],
+    "responseParams": [
+      {
+        "nameEn": "resultCode",
+        "nameKo": "resultCode",
+        "sample": "1",
+        "description": "00"
+      },
+      {
+        "nameEn": "resultMsg",
+        "nameKo": "resultMsg",
+        "sample": "1",
+        "description": "NORMAL SERVICE"
+      },
+      {
+        "nameEn": "items",
+        "nameKo": "items",
+        "sample": "",
+        "description": ""
+      },
+      {
+        "nameEn": "numOfRows",
+        "nameKo": "numOfRows",
+        "sample": "1",
+        "description": "10"
+      },
+      {
+        "nameEn": "pageNo",
+        "nameKo": "pageNo",
+        "sample": "1",
+        "description": "1"
+      },
+      {
+        "nameEn": "totalCount",
+        "nameKo": "totalCount",
+        "sample": "1",
+        "description": "17"
+      }
+    ],
+    "exampleUrls": [],
+    "errorCodes": [
+      {
+        "code": "1",
+        "message": "APPLICATION_ERROR",
+        "description": "어플리케이션 에러"
+      },
+      {
+        "code": "10",
+        "message": "INVALID_REQUEST_PARAMETER_ERROR",
+        "description": "잘못된 요청 파라미터 에러"
+      },
+      {
+        "code": "12",
+        "message": "NO_OPENAPI_SERVICE_ERROR",
+        "description": "해당 오픈API서비스가 없거나 폐기됨"
+      },
+      {
+        "code": "20",
+        "message": "SERVICE_ACCESS_DENIED_ERROR",
+        "description": "서비스 접근거부"
+      },
+      {
+        "code": "22",
+        "message": "LIMITED_NUMBER_OF_SERVICE_REQUESTS_EXCEEDS_ERROR",
+        "description": "서비스 요청제한횟수 초과에러"
+      },
+      {
+        "code": "30",
+        "message": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
+        "description": "등록되지 않은 서비스키"
+      },
+      {
+        "code": "31",
+        "message": "DEADLINE_HAS_EXPIRED_ERROR",
+        "description": "기한이 만료된 서비스키"
+      },
+      {
+        "code": "32",
+        "message": "UNREGISTERED_IP_ERROR",
+        "description": "등록되지 않은 IP"
+      },
+      {
+        "code": "99",
+        "message": "UNKNOWN_ERROR",
+        "description": "기타에러"
+      },
+      {
+        "code": "900",
+        "message": "공공데이터포털 게이트웨이 인증 오류가 발생하였습니다.",
+        "description": "공공데이터 포털과 한국산업인력공단 오픈 API 시스템의 게이트웨이 인증 오류가 발생한 경우"
+      },
+      {
+        "code": "910",
+        "message": "필수 파라미터 값이 누락되었습니다.",
+        "description": "오픈 API 호출을 위한 필수 파라미터가 누락된 경우"
+      },
+      {
+        "code": "920",
+        "message": "잘못된 dataFormat 값을 호출하였습니다. json 또는 xml만 호출이 가능합니다.",
+        "description": "응답 데이터 포맷(dataFormat)에 json 또는 xml이 아닌 다른 값이 입력된 경우"
+      },
+      {
+        "code": "930",
+        "message": "한 페이지당 조회 가능한 최대 목록 수를 초과했습니다.",
+        "description": "한 페이지당 조회 가능한 최대 목록 수를 초과하는 경우"
+      },
+      {
+        "code": "940",
+        "message": "잘못된 토큰 파라미터 입니다.",
+        "description": "잘못된 토큰 파라미터로 구성된 경우"
+      },
+      {
+        "code": "941",
+        "message": "토큰 유효기한이 만료되었습니다. 파일 다운로드 가능기한은 목록 취득 후 1시간내 입니다.",
+        "description": "목록 취득 후 토큰 유효기한인 1시간이 지났을 경우"
+      },
+      {
+        "code": "950",
+        "message": "지정된 파일을 찾을 수 없습니다.",
+        "description": "해당 파일이 서버에 존재하지 않는 경우"
+      },
+      {
+        "code": "990",
+        "message": "HRDK 오픈 API 서버에러가 발생하였습니다.",
+        "description": "HRDK 오픈 API 서버에 예상하지 못한 서버 에러가 발생한 경우"
+      }
+    ],
+    "operationNameKo": "NCS 능력단위별 자격 종목 목록 조회",
+    "operationNameEn": "getNcsClCdJmList",
+    "keywords": [
+      "getncsclcdjmlist",
+      "ncsclcdjm",
+      "ncs능력단위별자격종목목록조회",
+      "ncs능력단위별자격종목조회서비스",
+      "한국산업인력공단ncs능력단위별자격종목조회"
+    ]
+  },
+  {
+    "fileName": "[한국산업인력공단]국가자격 시험일정.docx",
+    "title": "[한국산업인력공단]국가자격 시험일정",
+    "serviceNameKo": "국가자격 시험일정 조회 서비스",
+    "serviceNameEn": "qualExamSchd",
+    "serviceDescription": "시행년도, 자격구분, 종목을 기준으로 원서접수일, 시험일, 합격자 발표일 등의 국가자격 시험일정 목록을 조회하는 국가자격 시험일정 조회 서비스",
+    "callbackUrl": "http://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList",
+    "authParamName": "serviceKey",
+    "defaultParams": {
+      "numOfRows": "10",
+      "pageNo": "1",
+      "dataFormat": "xml",
+      "implYy": "2020",
+      "qualgbCd": "T",
+      "jmCd": "7910"
+    },
+    "requestParams": [
+      {
+        "nameEn": "serviceKey",
+        "nameKo": "인증키",
+        "size": "100",
+        "required": "1",
+        "sample": "인증키 / (URL Encode)",
+        "description": "공공데이터포털에서 발급받은 인증키"
+      },
+      {
+        "nameEn": "numOfRows",
+        "nameKo": "한 페이지 결과 수",
+        "size": "4",
+        "required": "1",
+        "sample": "10",
+        "description": "한 페이지 결과 수"
+      },
+      {
+        "nameEn": "pageNo",
+        "nameKo": "페이지 번호",
+        "size": "4",
+        "required": "1",
+        "sample": "1",
+        "description": "페이지 번호"
+      },
+      {
+        "nameEn": "dataFormat",
+        "nameKo": "응답 데이터 포맷",
+        "size": "4",
+        "required": "1",
+        "sample": "xml",
+        "description": "응답 데이터 표준 형식 / - xml / json / (대소문자 구분 없음)"
+      },
+      {
+        "nameEn": "implYy",
+        "nameKo": "시행년도",
+        "size": "4",
+        "required": "1",
+        "sample": "2020",
+        "description": "시행년도"
+      },
+      {
+        "nameEn": "qualgbCd",
+        "nameKo": "자격구분코드",
+        "size": "2",
+        "required": "0",
+        "sample": "T",
+        "description": "자격구분코드 / - T : 국가기술자격 / - C : 과정평가형자격  / - W : 일학습병행자격 / - S : 국가전문자격"
+      },
+      {
+        "nameEn": "jmCd",
+        "nameKo": "종목코드",
+        "size": "4",
+        "required": "0",
+        "sample": "7910",
+        "description": "종목코드 값 / (예) 7910 : 한식조리 기능사(검정형)"
+      }
+    ],
+    "responseParams": [
+      {
+        "nameEn": "resultCode",
+        "nameKo": "resultCode",
+        "sample": "1",
+        "description": "00"
+      },
+      {
+        "nameEn": "resultMsg",
+        "nameKo": "resultMsg",
+        "sample": "1",
+        "description": "NORMAL SERVICE"
+      },
+      {
+        "nameEn": "items",
+        "nameKo": "items",
+        "sample": "",
+        "description": ""
+      },
+      {
+        "nameEn": "numOfRows",
+        "nameKo": "numOfRows",
+        "sample": "1",
+        "description": "10"
+      },
+      {
+        "nameEn": "pageNo",
+        "nameKo": "pageNo",
+        "sample": "1",
+        "description": "1"
+      },
+      {
+        "nameEn": "totalCount",
+        "nameKo": "totalCount",
+        "sample": "1",
+        "description": "17"
+      }
+    ],
+    "exampleUrls": [],
+    "errorCodes": [
+      {
+        "code": "1",
+        "message": "APPLICATION_ERROR",
+        "description": "어플리케이션 에러"
+      },
+      {
+        "code": "10",
+        "message": "INVALID_REQUEST_PARAMETER_ERROR",
+        "description": "잘못된 요청 파라미터 에러"
+      },
+      {
+        "code": "12",
+        "message": "NO_OPENAPI_SERVICE_ERROR",
+        "description": "해당 오픈API서비스가 없거나 폐기됨"
+      },
+      {
+        "code": "20",
+        "message": "SERVICE_ACCESS_DENIED_ERROR",
+        "description": "서비스 접근거부"
+      },
+      {
+        "code": "22",
+        "message": "LIMITED_NUMBER_OF_SERVICE_REQUESTS_EXCEEDS_ERROR",
+        "description": "서비스 요청제한횟수 초과에러"
+      },
+      {
+        "code": "30",
+        "message": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
+        "description": "등록되지 않은 서비스키"
+      },
+      {
+        "code": "31",
+        "message": "DEADLINE_HAS_EXPIRED_ERROR",
+        "description": "기한이 만료된 서비스키"
+      },
+      {
+        "code": "32",
+        "message": "UNREGISTERED_IP_ERROR",
+        "description": "등록되지 않은 IP"
+      },
+      {
+        "code": "99",
+        "message": "UNKNOWN_ERROR",
+        "description": "기타에러"
+      },
+      {
+        "code": "900",
+        "message": "공공데이터포털 게이트웨이 인증 오류가 발생하였습니다.",
+        "description": "공공데이터 포털과 한국산업인력공단 오픈 API 시스템의 게이트웨이 인증 오류가 발생한 경우"
+      },
+      {
+        "code": "910",
+        "message": "필수 파라미터 값이 누락되었습니다.",
+        "description": "오픈 API 호출을 위한 필수 파라미터가 누락된 경우"
+      },
+      {
+        "code": "920",
+        "message": "잘못된 dataFormat 값을 호출하였습니다. json 또는 xml만 호출이 가능합니다.",
+        "description": "응답 데이터 포맷(dataFormat)에 json 또는 xml이 아닌 다른 값이 입력된 경우"
+      },
+      {
+        "code": "930",
+        "message": "한 페이지당 조회 가능한 최대 목록 수를 초과했습니다.",
+        "description": "한 페이지당 조회 가능한 최대 목록 수를 초과하는 경우"
+      },
+      {
+        "code": "940",
+        "message": "잘못된 토큰 파라미터 입니다.",
+        "description": "잘못된 토큰 파라미터로 구성된 경우"
+      },
+      {
+        "code": "941",
+        "message": "토큰 유효기한이 만료되었습니다. 파일 다운로드 가능기한은 목록 취득 후 1시간내 입니다.",
+        "description": "목록 취득 후 토큰 유효기한인 1시간이 지났을 경우"
+      },
+      {
+        "code": "950",
+        "message": "지정된 파일을 찾을 수 없습니다.",
+        "description": "해당 파일이 서버에 존재하지 않는 경우"
+      },
+      {
+        "code": "990",
+        "message": "HRDK 오픈 API 서버에러가 발생하였습니다.",
+        "description": "HRDK 오픈 API 서버에 예상하지 못한 서버 에러가 발생한 경우"
+      }
+    ],
+    "operationNameKo": "국가자격 시험일정 목록 조회",
+    "operationNameEn": "getQualExamSchdList",
+    "keywords": [
+      "getqualexamschdlist",
+      "qualexamschd",
+      "국가자격시험일정목록조회",
+      "국가자격시험일정조회서비스",
+      "한국산업인력공단국가자격시험일정"
+    ]
+  },
+  {
+    "fileName": "[한국산업인력공단]국가자격취득자 현황 조회.docx",
+    "title": "[한국산업인력공단]국가자격취득자 현황 조회",
+    "serviceNameKo": "국가자격취득자 현황 조회 서비스",
+    "serviceNameEn": "qualAcquPtcond",
+    "serviceDescription": "자격구분, 취득년도, 지역, 연령, 성별, 계열, 종목 등을 기준으로 국가기술자격, 과정평가형자격, 일학습병행자격의 자격취득자 현황을 조회하는 국가자격취득자 현황 조회 서비스",
+    "callbackUrl": "/getQualAcquPtcond",
+    "authParamName": "serviceKey",
+    "defaultParams": {
+      "numOfRows": "10",
+      "pageNo": "1",
+      "dataFormat": "xml",
+      "acquYy": "2020",
+      "qualgbCd": "T",
+      "rgnCd": "001",
+      "ageGrupCd": "3",
+      "genderCd": "M",
+      "seriesCd": "03",
+      "jmCd": "1320",
+      "jmNm": "정보처리기사"
+    },
+    "requestParams": [
+      {
+        "nameEn": "serviceKey",
+        "nameKo": "인증키",
+        "size": "100",
+        "required": "1",
+        "sample": "인증키 / (URL Encode)",
+        "description": "공공데이터포털에서 발급받은 인증키"
+      },
+      {
+        "nameEn": "numOfRows",
+        "nameKo": "한 페이지 결과 수",
+        "size": "4",
+        "required": "1",
+        "sample": "10",
+        "description": "한 페이지 결과 수"
+      },
+      {
+        "nameEn": "pageNo",
+        "nameKo": "페이지 번호",
+        "size": "4",
+        "required": "1",
+        "sample": "1",
+        "description": "페이지 번호"
+      },
+      {
+        "nameEn": "dataFormat",
+        "nameKo": "응답 데이터 포맷",
+        "size": "4",
+        "required": "1",
+        "sample": "xml",
+        "description": "응답 데이터 표준 형식 / - xml / json / (대소문자 구분 없음)"
+      },
+      {
+        "nameEn": "acquYy",
+        "nameKo": "취득년도",
+        "size": "4",
+        "required": "1",
+        "sample": "2020",
+        "description": "자격취득년도"
+      },
+      {
+        "nameEn": "qualgbCd",
+        "nameKo": "자격구분코드",
+        "size": "1",
+        "required": "1",
+        "sample": "T",
+        "description": "자격구분코드 / - T : 국가기술자격 / - C : 과정평가형자격 / - W : 일학습병행자격"
+      },
+      {
+        "nameEn": "rgnCd",
+        "nameKo": "지역코드",
+        "size": "3",
+        "required": "0",
+        "sample": "001",
+        "description": "거주지 지역코드 / - 001 : 서울 / - 002 : 경기 / - 003 : 인천 / - 004 : 강원 / - 005 : 충북 / - 006 : 충남 / - 007 : 대전 / - 008 : 경북 / - 009 : 대구 / - 010 : 전북 / - 011 : 경남 / - 012 : 울산 / - 013 : 부산 / - 014 : 광주 / - 015 : 전남 / - 016 : 제주 / - 017 : 세종"
+      },
+      {
+        "nameEn": "ageGrupCd",
+        "nameKo": "연령대코드",
+        "size": "1",
+        "required": "0",
+        "sample": "3",
+        "description": "취득 당시 연령대코드 / - 0 : 10세 미만 / - 1 : 10대 / - 2 : 20대 / - 3 : 30대 / - 4 : 40대 / - 5 : 50대 / - 6 : 60대 / - 7 : 70대 / - 8 : 80대 / - 9 : 90대"
+      },
+      {
+        "nameEn": "genderCd",
+        "nameKo": "성별코드",
+        "size": "1",
+        "required": "0",
+        "sample": "M",
+        "description": "성별코드 / - M : 남성 / - F : 여성"
+      },
+      {
+        "nameEn": "seriesCd",
+        "nameKo": "계열코드",
+        "size": "2",
+        "required": "0",
+        "sample": "03",
+        "description": "자격종목의 계열코드"
+      },
+      {
+        "nameEn": "jmCd",
+        "nameKo": "종목코드",
+        "size": "4",
+        "required": "0",
+        "sample": "1320",
+        "description": "자격종목코드"
+      },
+      {
+        "nameEn": "jmNm",
+        "nameKo": "종목명",
+        "size": "100",
+        "required": "0",
+        "sample": "정보처리기사",
+        "description": "자격종목명"
+      }
+    ],
+    "responseParams": [
+      {
+        "nameEn": "resultCode",
+        "nameKo": "resultCode",
+        "sample": "1",
+        "description": "00"
+      },
+      {
+        "nameEn": "resultMsg",
+        "nameKo": "resultMsg",
+        "sample": "1",
+        "description": "NORMAL SERVICE"
+      },
+      {
+        "nameEn": "items",
+        "nameKo": "items",
+        "sample": "",
+        "description": ""
+      },
+      {
+        "nameEn": "numOfRows",
+        "nameKo": "numOfRows",
+        "sample": "1",
+        "description": "10"
+      },
+      {
+        "nameEn": "pageNo",
+        "nameKo": "pageNo",
+        "sample": "1",
+        "description": "1"
+      },
+      {
+        "nameEn": "totalCount",
+        "nameKo": "totalCount",
+        "sample": "1",
+        "description": "17"
+      }
+    ],
+    "exampleUrls": [],
+    "errorCodes": [
+      {
+        "code": "1",
+        "message": "APPLICATION_ERROR",
+        "description": "어플리케이션 에러"
+      },
+      {
+        "code": "10",
+        "message": "INVALID_REQUEST_PARAMETER_ERROR",
+        "description": "잘못된 요청 파라미터 에러"
+      },
+      {
+        "code": "12",
+        "message": "NO_OPENAPI_SERVICE_ERROR",
+        "description": "해당 오픈API서비스가 없거나 폐기됨"
+      },
+      {
+        "code": "20",
+        "message": "SERVICE_ACCESS_DENIED_ERROR",
+        "description": "서비스 접근거부"
+      },
+      {
+        "code": "22",
+        "message": "LIMITED_NUMBER_OF_SERVICE_REQUESTS_EXCEEDS_ERROR",
+        "description": "서비스 요청제한횟수 초과에러"
+      },
+      {
+        "code": "30",
+        "message": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
+        "description": "등록되지 않은 서비스키"
+      },
+      {
+        "code": "31",
+        "message": "DEADLINE_HAS_EXPIRED_ERROR",
+        "description": "기한이 만료된 서비스키"
+      },
+      {
+        "code": "32",
+        "message": "UNREGISTERED_IP_ERROR",
+        "description": "등록되지 않은 IP"
+      },
+      {
+        "code": "99",
+        "message": "UNKNOWN_ERROR",
+        "description": "기타에러"
+      },
+      {
+        "code": "900",
+        "message": "공공데이터포털 게이트웨이 인증 오류가 발생하였습니다.",
+        "description": "공공데이터 포털과 한국산업인력공단 오픈 API 시스템의 게이트웨이 인증 오류가 발생한 경우"
+      },
+      {
+        "code": "910",
+        "message": "필수 파라미터 값이 누락되었습니다.",
+        "description": "오픈 API 호출을 위한 필수 파라미터가 누락된 경우"
+      },
+      {
+        "code": "920",
+        "message": "잘못된 dataFormat 값을 호출하였습니다. json 또는 xml만 호출이 가능합니다.",
+        "description": "응답 데이터 포맷(dataFormat)에 json 또는 xml이 아닌 다른 값이 입력된 경우"
+      },
+      {
+        "code": "930",
+        "message": "한 페이지당 조회 가능한 최대 목록 수를 초과했습니다.",
+        "description": "한 페이지당 조회 가능한 최대 목록 수를 초과하는 경우"
+      },
+      {
+        "code": "940",
+        "message": "잘못된 토큰 파라미터 입니다.",
+        "description": "잘못된 토큰 파라미터로 구성된 경우"
+      },
+      {
+        "code": "941",
+        "message": "토큰 유효기한이 만료되었습니다. 파일 다운로드 가능기한은 목록 취득 후 1시간내 입니다.",
+        "description": "목록 취득 후 토큰 유효기한인 1시간이 지났을 경우"
+      },
+      {
+        "code": "950",
+        "message": "지정된 파일을 찾을 수 없습니다.",
+        "description": "해당 파일이 서버에 존재하지 않는 경우"
+      },
+      {
+        "code": "990",
+        "message": "HRDK 오픈 API 서버에러가 발생하였습니다.",
+        "description": "HRDK 오픈 API 서버에 예상하지 못한 서버 에러가 발생한 경우"
+      }
+    ],
+    "operationNameKo": "국가기술자격, 과정평가형자격, 일학습병행자격의 자격취득자 현황 조회",
+    "operationNameEn": "getQualAcquPtcond",
+    "keywords": [
+      "getqualacquptcond",
+      "qualacquptcond",
+      "국가기술자격과정평가형자격일학습병행자격의자격취득자현황조회",
+      "국가자격취득자현황조회서비스",
+      "한국산업인력공단국가자격취득자현황조회"
+    ]
+  },
+  {
+    "fileName": "OPEN-API_과정평가형일학습병행 NCS 관련정보.docx",
+    "title": "OPEN-API_과정평가형일학습병행 NCS 관련정보",
+    "serviceNameKo": "NCS 관련 정보 서비스",
+    "serviceNameEn": "Ncs1info",
+    "serviceDescription": "1) 페이지(페이지 번호, 페이지당 데이터 수), 제공형태(json, xml)별 능력단위코드,능력단위명,능력단위수준,대분류명,중분류명,소분류명,세분류명,능력단위정의 등의 정보를 제공하는 “NCS 관련 정보” 서비스로 “과정평가형, 일학습병행 정보 조회” API 서비스 중 하나",
+    "callbackUrl": "https://c.q-net.or.kr/openapi/Ncs1info/ncsinfo.do",
+    "authParamName": "ServiceKey",
+    "defaultParams": {
+      "type": "json",
+      "pageNo": "1",
+      "numOfRows": "10"
+    },
+    "requestParams": [
+      {
+        "nameEn": "type",
+        "nameKo": "제공형태",
+        "size": "4",
+        "required": "0",
+        "sample": "json",
+        "description": "제공형태(json/xml) / - 기본값 : json / - 대소문자구분 없음"
+      },
+      {
+        "nameEn": "pageNo",
+        "nameKo": "페이지 번호",
+        "size": "5",
+        "required": "0",
+        "sample": "1",
+        "description": "페이지 번호 / - 기본값 : 1"
+      },
+      {
+        "nameEn": "numOfRows",
+        "nameKo": "페이지당 데이터 수",
+        "size": "5",
+        "required": "0",
+        "sample": "10",
+        "description": "페이지당 데이터 수 / - 기본값 : 10"
+      },
+      {
+        "nameEn": "ServiceKey",
+        "nameKo": "인증키",
+        "size": "100",
+        "required": "1",
+        "sample": "인증키 (URL-Encode)",
+        "description": "공공데이터포털에서 발급받은 인증키"
+      }
+    ],
+    "responseParams": [
+      {
+        "nameEn": "resultCode",
+        "nameKo": "결과코드",
+        "sample": "00",
+        "description": "결과코드"
+      },
+      {
+        "nameEn": "resultMsg",
+        "nameKo": "결과메세지",
+        "sample": "NORMAL SERVICE",
+        "description": "결과메시지"
+      },
+      {
+        "nameEn": "totalCount",
+        "nameKo": "데이터 총 개수",
+        "sample": "1,306",
+        "description": "데이터 총 개수"
+      },
+      {
+        "nameEn": "pageNo",
+        "nameKo": "페이지 번호",
+        "sample": "1",
+        "description": "페이지 번호"
+      },
+      {
+        "nameEn": "numOfRows",
+        "nameKo": "페이지당 데이터 수",
+        "sample": "10",
+        "description": "페이지당 데이터 수"
+      },
+      {
+        "nameEn": "ncsClCd",
+        "nameKo": "능력단위코드",
+        "sample": "0101010101_17v2",
+        "description": "능력단위코드"
+      },
+      {
+        "nameEn": "compeUnitName",
+        "nameKo": "능력단위명",
+        "sample": "공적개발원조사업 개발전략수립",
+        "description": "능력단위명"
+      },
+      {
+        "nameEn": "compeUnitLevel",
+        "nameKo": "능력단위수준",
+        "sample": "7",
+        "description": "능력단위수준"
+      },
+      {
+        "nameEn": "ncsLclasCdnm",
+        "nameKo": "대분류명",
+        "sample": "사업관리",
+        "description": "대분류명"
+      },
+      {
+        "nameEn": "ncsMclasCdnm",
+        "nameKo": "중분류명",
+        "sample": "사업관리",
+        "description": "중분류명"
+      },
+      {
+        "nameEn": "ncsSclasCdnm",
+        "nameKo": "소분류명",
+        "sample": "프로젝트관리",
+        "description": "소분류명"
+      },
+      {
+        "nameEn": "ncsSubdCdnm",
+        "nameKo": "세분류명",
+        "sample": "공적개발원조사업관리",
+        "description": "세분류명"
+      },
+      {
+        "nameEn": "compeUnitDef",
+        "nameKo": "능력단위정의",
+        "sample": "공적개발원조사업 개발전략 수립이란 협력대상국의 정책, 제도, 법령, 현지여건을 토대로 개발환경을 검토하고 자국의 협력환경 분석에 의한 비교우위를 도출하여 협력대상국의 경제·사회개발을 촉진하기 위한 종합적 협력대상국 지원전략을 수립하는 능력이다.",
+        "description": "능력단위정의"
+      }
+    ],
+    "exampleUrls": [
+      "https://c.q-net.or.kr/openapi/Ncs1info/ncsinfo.do?type=xml&pageNo=1&numOfRows=10&ServiceKey=서비스키",
+      "https://c.q-net.or.kr/openapi/Ncs1info/ncsinfo.do?type=json&pageNo=1&numOfRows=10&ServiceKey=서비스키"
+    ],
+    "errorCodes": [
+      {
+        "code": "0",
+        "message": "NORMAL_CODE",
+        "description": "정상"
+      },
+      {
+        "code": "1",
+        "message": "APPLICATION_ERROR",
+        "description": "어플리케이션 에러"
+      },
+      {
+        "code": "2",
+        "message": "DB_ERROR",
+        "description": "데이터베이스 에러"
+      },
+      {
+        "code": "3",
+        "message": "NODATA_ERROR",
+        "description": "데이터없음 에러"
+      },
+      {
+        "code": "4",
+        "message": "HTTP_ERROR",
+        "description": "HTTP 에러"
+      },
+      {
+        "code": "5",
+        "message": "SERVICETIMEOUT_ERROR",
+        "description": "서비스 연결실패 에러"
+      },
+      {
+        "code": "10",
+        "message": "INVALID_REQUEST_PARAMETER_ERROR",
+        "description": "잘못된 요청 파라메터 에러"
+      },
+      {
+        "code": "11",
+        "message": "NO_MANDATORY_REQUEST_PARAMETERS_ERROR",
+        "description": "필수요청 파라메터가 없음"
+      },
+      {
+        "code": "12",
+        "message": "NO_OPENAPI_SERVICE_ERROR",
+        "description": "해당 오픈API서비스가 없거나 폐기됨"
+      },
+      {
+        "code": "20",
+        "message": "SERVICE_ACCESS_DENIED_ERROR",
+        "description": "서비스 접근거부"
+      },
+      {
+        "code": "21",
+        "message": "TEMPORARILY_DISABLE_THE_SERVICEKEY_ERROR",
+        "description": "일시적으로 사용할 수 없는 서비스 키"
+      },
+      {
+        "code": "22",
+        "message": "LIMITED_NUMBER_OF_SERVICE_REQUESTS_EXCEEDS_ERROR",
+        "description": "서비스 요청제한횟수 초과에러"
+      },
+      {
+        "code": "30",
+        "message": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
+        "description": "등록되지 않은 서비스키"
+      },
+      {
+        "code": "31",
+        "message": "DEADLINE_HAS_EXPIRED_ERROR",
+        "description": "기한만료된 서비스키"
+      },
+      {
+        "code": "32",
+        "message": "UNREGISTERED_IP_ERROR",
+        "description": "등록되지 않은 IP"
+      },
+      {
+        "code": "33",
+        "message": "UNSIGNED_CALL_ERROR",
+        "description": "서명되지 않은 호출"
+      },
+      {
+        "code": "99",
+        "message": "UNKNOWN_ERROR",
+        "description": "기타에러"
+      }
+    ],
+    "operationNameKo": "NCS 관련 정보",
+    "operationNameEn": "ncsinfo",
+    "keywords": [
+      "ncs1info",
+      "ncsinfo",
+      "ncs관련정보",
+      "ncs관련정보서비스",
+      "openapi과정평가형일학습병행ncs관련정보"
+    ]
+  },
+  {
+    "fileName": "OpenAPI-NCS(국가직무능력표준) 정보 조회서비스_V1.8.docx",
+    "title": "OpenAPI-NCS(국가직무능력표준) 정보 조회서비스_V1.8",
+    "serviceNameKo": "",
+    "serviceNameEn": "",
+    "serviceDescription": "",
+    "callbackUrl": "",
+    "authParamName": "ServiceKey",
+    "defaultParams": {
+      "오퍼레이션 정보": "초당 최대 트랜잭션"
+    },
+    "requestParams": [
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "오퍼레이션 유형",
+        "size": "조회",
+        "required": "오퍼레이션명(영문)",
+        "sample": "NCS Classification",
+        "description": "NCS Classification"
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "오퍼레이션 설명",
+        "size": "국가직무능력표준을 기준으로 대분류, 중분류, 소분류, 세분류, 능력단위 등 NCS 분류체계에 대한 정보를 조회 할 수 있다.",
+        "required": "국가직무능력표준을 기준으로 대분류, 중분류, 소분류, 세분류, 능력단위 등 NCS 분류체계에 대한 정보를 조회 할 수 있다.",
+        "sample": "국가직무능력표준을 기준으로 대분류, 중분류, 소분류, 세분류, 능력단위 등 NCS 분류체계에 대한 정보를 조회 할 수 있다.",
+        "description": "국가직무능력표준을 기준으로 대분류, 중분류, 소분류, 세분류, 능력단위 등 NCS 분류체계에 대한 정보를 조회 할 수 있다."
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "Call Back URL",
+        "size": "http://www.ncs.go.kr/api/openapi1.do",
+        "required": "http://www.ncs.go.kr/api/openapi1.do",
+        "sample": "http://www.ncs.go.kr/api/openapi1.do",
+        "description": "http://www.ncs.go.kr/api/openapi1.do"
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "최대 메시지 사이즈",
+        "size": "[5000 bytes]",
+        "required": "[5000 bytes]",
+        "sample": "[5000 bytes]",
+        "description": "[5000 bytes]"
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "평균 응답 시간",
+        "size": "[3000 ms]",
+        "required": "초당 최대 트랜잭션",
+        "sample": "초당 최대 트랜잭션",
+        "description": "[30 tps]"
+      }
+    ],
+    "responseParams": [
+      {
+        "nameEn": "returnType",
+        "nameKo": "페이지 타입",
+        "sample": "xml/json 둘중 하나",
+        "description": "전송받을 페이지 타입"
+      },
+      {
+        "nameEn": "pageNo",
+        "nameKo": "페이지번호",
+        "sample": "1",
+        "description": "페이지 번호 1 ~ 999"
+      },
+      {
+        "nameEn": "numOfRows",
+        "nameKo": "한 페이지당 표시 건수",
+        "sample": "10 ~ 100",
+        "description": "페이지당 표시건수 10 이상 100 이하"
+      },
+      {
+        "nameEn": "serviceKey",
+        "nameKo": "서비스인증키",
+        "sample": "공공데이터 포탈에서 발급받은 인증키",
+        "description": "발급받은 인증키"
+      }
+    ],
+    "exampleUrls": [],
+    "errorCodes": [
+      {
+        "code": "http://www.ncs.go.kr/api/openapi1.do?serviceKey=TEST_SERVICE_KEY&returnType=xml&pageNo=1&numOfRows=10",
+        "message": "",
+        "description": ""
+      },
+      {
+        "code": "응답 메시지",
+        "message": "",
+        "description": ""
+      },
+      {
+        "code": "< <?xml version=\"1.0\" encoding=\"UTF-8\" ?>  /  <root> / <data> / <row> / <ncsDegr> / <![CDATA[ 7 ]]> / </ncsDegr> / <ncsLclasCd> / <![CDATA[ 01 ]]> / </ncsLclasCd> / <ncsLclasCdNm> / <![CDATA[ 사업관리 ]]> / </ncsLclasCdNm> / <ncsMclasCd> / <![CDATA[ 01 ]]> / </ncsMclasCd> / <ncsMclasCdNm> / <![CDATA[ 사업관리 ]]> / </ncsMclasCdNm> / <ncsSclasCd> / <![CDATA[ 01 ]]> / </ncsSclasCd> / <ncsSclasCdNm> / <![CDATA[ 프로젝트관리 ]]> / </ncsSclasCdNm> / <ncsSubdCd> / <![CDATA[ 01 ]]> / </ncsSubdCd> / <ncsSubdCdNm> / <![CDATA[ 공적개발원조사업관리 ]]> / </ncsSubdCdNm> / </row> / <row> / <ncsDegr> / <![CDATA[ 7 ]]> / </ncsDegr> / <ncsLclasCd> / <![CDATA[ 01 ]]> / </ncsLclasCd> / <ncsLclasCdNm> / <![CDATA[ 사업관리 ]]> / </ncsLclasCdNm> / <ncsMclasCd> / <![CDATA[ 01 ]]> / </ncsMclasCd> / <ncsMclasCdNm> / <![CDATA[ 사업관리 ]]> / </ncsMclasCdNm> / <ncsSclasCd> / <![CDATA[ 01 ]]> / </ncsSclasCd> / <ncsSclasCdNm> / <![CDATA[ 프로젝트관리 ]]> / </ncsSclasCdNm> / <ncsSubdCd> / <![CDATA[ 02 ]]> / </ncsSubdCd> / <ncsSubdCdNm> / <![CDATA[ 프로젝트관리 ]]> / </ncsSubdCdNm> / </row> / </data> / <dataInfo> / <message> / <![CDATA[ 정상 ]]> / </message> / <totCnt> / <![CDATA[ 947 ]]> / </totCnt> / <pageNo> / <![CDATA[ 1 ]]> / </pageNo> / <code> / <![CDATA[ 000 ]]> / </code> / <totalPage> / <![CDATA[ 474 ]]> / </totalPage> / </dataInfo> / </root>",
+        "message": "",
+        "description": ""
+      }
+    ],
+    "operationNameKo": "국가직무능력표준 정보",
+    "operationNameEn": "서비스명(국문)",
+    "keywords": [
+      "openapincs국가직무능력표준정보조회서비스v18",
+      "국가직무능력표준정보",
+      "서비스명국문"
+    ]
+  },
+  {
+    "fileName": "국가기술자격_종목 정보.docx",
+    "title": "국가기술자격_종목 정보",
+    "serviceNameKo": "",
+    "serviceNameEn": "",
+    "serviceDescription": "",
+    "callbackUrl": "",
+    "authParamName": "ServiceKey",
+    "defaultParams": {
+      "1": "N/A"
+    },
+    "requestParams": [
+      {
+        "nameEn": "1",
+        "nameKo": "종목 정보",
+        "size": "getList",
+        "required": "국가기술자격 종목 정보",
+        "sample": "N/A",
+        "description": ""
+      }
+    ],
+    "responseParams": [
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "오퍼레이션 유형",
+        "sample": "getList",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "오퍼레이션 설명",
+        "sample": "국가기술자격 종목 정보(변경이력, 변천과정등)를 조회할 수 있다.",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "Call Back URL",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "최대 메시지 사이즈",
+        "sample": "[ 1000K bytes]",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "평균 응답 시간",
+        "sample": "[ 30 tps]",
+        "description": ""
+      }
+    ],
+    "exampleUrls": [],
+    "errorCodes": [
+      {
+        "code": "Career",
+        "message": "진로 및 전망",
+        "description": "10000"
+      },
+      {
+        "code": "engJmNm",
+        "message": "자격영문명",
+        "description": "200"
+      },
+      {
+        "code": "hist",
+        "message": "변천과정",
+        "description": "10000"
+      },
+      {
+        "code": "implNm",
+        "message": "시행기관",
+        "description": "20"
+      },
+      {
+        "code": "instiNm",
+        "message": "관련부처",
+        "description": "100"
+      },
+      {
+        "code": "jmNm",
+        "message": "자격명",
+        "description": "100"
+      },
+      {
+        "code": "job",
+        "message": "수행직무",
+        "description": "10000"
+      },
+      {
+        "code": "mdobligFldNm",
+        "message": "직종",
+        "description": "200"
+      },
+      {
+        "code": "seriesNm",
+        "message": "자격등급",
+        "description": "20"
+      },
+      {
+        "code": "summary",
+        "message": "개요",
+        "description": "10000"
+      },
+      {
+        "code": "trend",
+        "message": "출제경향",
+        "description": "10000"
+      }
+    ],
+    "operationNameKo": "최초작성",
+    "operationNameEn": "최초작성",
+    "keywords": [
+      "20191115",
+      "국가기술자격종목정보",
+      "최초작성"
+    ]
+  },
+  {
+    "fileName": "국가기술자격_지역별 자격취득현황.docx",
+    "title": "국가기술자격_지역별 자격취득현황",
+    "serviceNameKo": "",
+    "serviceNameEn": "",
+    "serviceDescription": "",
+    "callbackUrl": "",
+    "authParamName": "ServiceKey",
+    "defaultParams": {
+      "1": "N/A",
+      "2": "N/A",
+      "3": "N/A"
+    },
+    "requestParams": [
+      {
+        "nameEn": "1",
+        "nameKo": "지역별 자격취득현황",
+        "size": "getAgeList",
+        "required": "지역별 연령별 자격취득현황",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "2",
+        "nameKo": "지역별 자격취득현황",
+        "size": "getGenList",
+        "required": "지역별 성별 자격취득현황",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "3",
+        "nameKo": "지역별 자격취득현황",
+        "size": "getYearList",
+        "required": "지역별 연도별 자격취득현황",
+        "sample": "N/A",
+        "description": ""
+      }
+    ],
+    "responseParams": [
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "오퍼레이션 유형",
+        "sample": "getAgeList",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "오퍼레이션 설명",
+        "sample": "지역별 연령별 자격취득현황을 조회할 수 있다.",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "Call Back URL",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "최대 메시지 사이즈",
+        "sample": "[ 1000K bytes]",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "평균 응답 시간",
+        "sample": "[ 30 tps]",
+        "description": ""
+      }
+    ],
+    "exampleUrls": [],
+    "errorCodes": [
+      {
+        "code": "acquCnt1",
+        "message": "10대이하 취득자수",
+        "description": "10"
+      },
+      {
+        "code": "acquCnt2",
+        "message": "20대 취득자수",
+        "description": "10"
+      },
+      {
+        "code": "acquCnt3",
+        "message": "30대 취득자수",
+        "description": "10"
+      },
+      {
+        "code": "acquCnt4",
+        "message": "40대 취득자수",
+        "description": "10"
+      },
+      {
+        "code": "acquCnt5",
+        "message": "50대이상 취득자수",
+        "description": "10"
+      },
+      {
+        "code": "grdNm",
+        "message": "등급",
+        "description": "30"
+      },
+      {
+        "code": "jmNm",
+        "message": "종목",
+        "description": "200"
+      },
+      {
+        "code": "rank",
+        "message": "순위",
+        "description": "10"
+      },
+      {
+        "code": "quart",
+        "message": "분기",
+        "description": "20"
+      },
+      {
+        "code": "rgnnm",
+        "message": "지역",
+        "description": "20"
+      },
+      {
+        "code": "stdYy",
+        "message": "기준년도",
+        "description": "4"
+      },
+      {
+        "code": "totcnt",
+        "message": "취득자수",
+        "description": "10"
+      }
+    ],
+    "operationNameKo": "최초작성",
+    "operationNameEn": "최초작성",
+    "keywords": [
+      "20191015",
+      "국가기술자격지역별자격취득현황",
+      "최초작성"
+    ]
+  },
+  {
+    "fileName": "국가기술자격_취득 관련 현황.docx",
+    "title": "국가기술자격_취득 관련 현황",
+    "serviceNameKo": "",
+    "serviceNameEn": "",
+    "serviceDescription": "",
+    "callbackUrl": "",
+    "authParamName": "ServiceKey",
+    "defaultParams": {
+      "1": "N/A",
+      "2": "N/A",
+      "3": "N/A",
+      "4": "N/A",
+      "5": "N/A",
+      "6": "N/A",
+      "7": "N/A",
+      "8": "N/A",
+      "9": "N/A"
+    },
+    "requestParams": [
+      {
+        "nameEn": "1",
+        "nameKo": "취득관련 현황",
+        "size": "getArtlList",
+        "required": "토목(산업)기사 자격취득자 현황",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "2",
+        "nameKo": "취득관련 현황",
+        "size": "getMajorList",
+        "required": "국가기술자격소지자현황",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "3",
+        "nameKo": "취득관련 현황",
+        "size": "getEhstList",
+        "required": "학력별취득현황",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "4",
+        "nameKo": "취득관련 현황",
+        "size": "getQualYearCurrList",
+        "required": "취득자연도별현황 성별,연령별,학력별(수탁기관현재년기준)",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "5",
+        "nameKo": "취득관련 현황",
+        "size": "getQualYearList",
+        "required": "취득자연도별현황 성별,연령별,학력별",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "6",
+        "nameKo": "취득관련 현황",
+        "size": "getMndList",
+        "required": "국방부검정을 통한 종목별 자격취득자 현황",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "7",
+        "nameKo": "취득관련 현황",
+        "size": "getAdminZoneList",
+        "required": "행정구역별연도별성별 취득현황",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "8",
+        "nameKo": "취득관련 현황",
+        "size": "getQualTimeList",
+        "required": "국가자격 취득소요기간",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "9",
+        "nameKo": "취득관련 현황",
+        "size": "getNewJmcdList",
+        "required": "신설종목취득현황",
+        "sample": "N/A",
+        "description": ""
+      }
+    ],
+    "responseParams": [
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "오퍼레이션 유형",
+        "sample": "getArtlList",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "오퍼레이션 설명",
+        "sample": "토목(산업)기사 자격취득자 현황을 조회할 수 있다.",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "Call Back URL",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "최대 메시지 사이즈",
+        "sample": "[ 1000K bytes]",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "평균 응답 시간",
+        "sample": "[ 30 tps]",
+        "description": ""
+      }
+    ],
+    "exampleUrls": [],
+    "errorCodes": [
+      {
+        "code": "giveNotcnt",
+        "message": "미교부자수",
+        "description": "10"
+      },
+      {
+        "code": "givecnt",
+        "message": "교부자수",
+        "description": "10"
+      },
+      {
+        "code": "implYy",
+        "message": "시행년도",
+        "description": "4"
+      },
+      {
+        "code": "reportGb",
+        "message": "대분류",
+        "description": "20"
+      },
+      {
+        "code": "reportGbCdNm",
+        "message": "소분류",
+        "description": "30"
+      }
+    ],
+    "operationNameKo": "최초작성",
+    "operationNameEn": "최초작성",
+    "keywords": [
+      "20190822",
+      "국가기술자격취득관련현황",
+      "최초작성"
+    ]
+  },
+  {
+    "fileName": "국가자격시험 시행장소 정보.docx",
+    "title": "국가자격시험 시행장소 정보",
+    "serviceNameKo": "",
+    "serviceNameEn": "",
+    "serviceDescription": "",
+    "callbackUrl": "",
+    "authParamName": "ServiceKey",
+    "defaultParams": {
+      "1": "N/A"
+    },
+    "requestParams": [
+      {
+        "nameEn": "1",
+        "nameKo": "국가자격시험 시험장소 정보",
+        "size": "getList",
+        "required": "국가자격시험 시험장소",
+        "sample": "N/A",
+        "description": ""
+      }
+    ],
+    "responseParams": [
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "오퍼레이션 유형",
+        "sample": "getList",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "오퍼레이션 설명",
+        "sample": "국가자격시험 시험장소 정보를 조회할 수 있다.",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "Call Back URL",
+        "sample": "N/A",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "최대 메시지 사이즈",
+        "sample": "[ 1000K bytes]",
+        "description": ""
+      },
+      {
+        "nameEn": "오퍼레이션 정보",
+        "nameKo": "평균 응답 시간",
+        "sample": "[ 30 tps]",
+        "description": ""
+      }
+    ],
+    "exampleUrls": [],
+    "errorCodes": [
+      {
+        "code": "address",
+        "message": "시행장소 주소",
+        "description": "3"
+      },
+      {
+        "code": "brchCd",
+        "message": "지사코드",
+        "description": "5"
+      },
+      {
+        "code": "brchNm",
+        "message": "지사명",
+        "description": "500"
+      },
+      {
+        "code": "examAreaGbNm",
+        "message": "시행장소 구분",
+        "description": "8"
+      },
+      {
+        "code": "examAreaNm",
+        "message": "시행장소명",
+        "description": "8"
+      },
+      {
+        "code": "plceLoctGid",
+        "message": "장소위치안내",
+        "description": "8"
+      },
+      {
+        "code": "telNo",
+        "message": "전화번호",
+        "description": "8"
+      },
+      {
+        "code": "resultCode",
+        "message": "결과코드",
+        "description": "2"
+      },
+      {
+        "code": "resultMsg",
+        "message": "결과메세지",
+        "description": "50"
+      },
+      {
+        "code": "numOfRows",
+        "message": "한 페이지 결과 수",
+        "description": "5"
+      },
+      {
+        "code": "pageNo",
+        "message": "페이지 수",
+        "description": "5"
+      },
+      {
+        "code": "totalCount",
+        "message": "데이터 총 개수",
+        "description": "10"
+      }
+    ],
+    "operationNameKo": "최초작성",
+    "operationNameEn": "최초작성",
+    "keywords": [
+      "20200901",
+      "국가자격시험시행장소정보",
+      "최초작성"
+    ]
+  }
+]

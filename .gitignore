@@ -1,0 +1,9 @@
+webapp/.env
+webapp/.runtime/
+webapp/data/*.sqlite
+webapp/data/*.sqlite-*
+webapp/data/local-store.json
+webapp/logs/
+webapp/front/.next/
+webapp/front/node_modules/
+webapp/backend/node_modules/

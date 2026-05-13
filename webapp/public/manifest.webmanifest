@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "JobA!+",
+  "short_name": "JobA!+",
+  "description": "공공데이터 기반 자격증, 시험일정, 응시자격, 교육과정, 학습계획 연결 웹앱",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f6f8",
+  "theme_color": "#0f2747",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
